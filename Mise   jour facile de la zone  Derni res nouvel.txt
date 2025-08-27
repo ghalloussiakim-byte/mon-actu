@@ -1,0 +1,47 @@
+// Mise à jour facile de la zone “Dernières nouvelles” à partir d’un tableau
+// Passez useDynamicFeed à true pour activer
+
+document.addEventListener('DOMContentLoaded', () => {
+	const useDynamicFeed = false; // true pour activer
+	if(!useDynamicFeed) return;
+
+	const latest = document.getElementById('latest-feed');
+	if(!latest) return;
+
+	const articles = [
+		{
+			cat: 'Politique',
+			dateISO: '2025-08-26',
+			dateTxt: '26 août 2025',
+			title: 'Budget: les arbitrages finaux',
+			excerpt: 'Où iront les priorités et quels ministères gagnent ou perdent.',
+			img: 'images/politique.jpg',
+			url: '#'
+		},
+		{
+			cat: 'Technologie',
+			dateISO: '2025-08-26',
+			dateTxt: '26 août 2025',
+			title: 'Startups: levées en hausse',
+			excerpt: 'Les tours de table s’accélèrent au troisième trimestre.',
+			img: 'images/technologie.jpg',
+			url: '#'
+		}
+	];
+
+	latest.innerHTML = articles.map(a => `
+	<article class="card">
+		<a class="card-media" href="${a.url}">
+			<img src="${a.img}" alt="${a.cat}">
+		</a>
+		<div class="card-body">
+			<div class="card-meta">
+				<span class="badge">${a.cat}</span>
+				<time datetime="${a.dateISO}">${a.dateTxt}</time>
+			</div>
+			<h3 class="card-title"><a href="${a.url}">${a.title}</a></h3>
+			<p class="card-excerpt">${a.excerpt}</p>
+		</div>
+	</article>
+	`).join('');
+});

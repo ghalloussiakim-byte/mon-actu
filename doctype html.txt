@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blog d’actualité quotidienne</title>
+  <!-- Typo: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="Blog personnel - Actualités du jour, Politique, International, Technologie, Culture">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text">Actu Quotidienne</span>
+      </a>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <ul>
+          <li><a href="#aujourdhui" class="active">Actualité du jour</a></li>
+          <li><a href="#politique">Politique</a></li>
+          <li><a href="#international">International</a></li>
+          <li><a href="#technologie">Technologie</a></li>
+          <li><a href="#culture">Culture</a></li>
+        </ul>
+      </nav>
+      <form class="search" role="search" aria-label="Recherche sur le site">
+        <input type="search" placeholder="Rechercher…" aria-label="Rechercher">
+        <button type="submit">Rechercher</button>
+      </form>
+    </div>
+  </header>
+
+  <main>
+    <section id="aujourdhui" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <h1>Actualité du jour</h1>
+          <p class="hero-sub">Votre résumé quotidien, mis à jour chaque jour.</p>
+          <div class="hero-actions">
+            <a href="#dernieres" class="btn primary">Voir les dernières nouvelles</a>
+            <a href="#politique" class="btn ghost">Explorer les catégories</a>
+          </div>
+        </div>
+        <figure class="hero-media" aria-label="Image mise en avant">
+          <img src="images/hero.jpg" alt="Illustration d'actualité">
+        </figure>
+      </div>
+    </section>
+
+    <section id="dernieres" class="section">
+      <div class="container section-header">
+        <h2>Dernières nouvelles</h2>
+        <p class="muted">Remplacez ou ajoutez des cartes ci-dessous, ou utilisez script.js.</p>
+      </div>
+      <div class="container">
+        <div class="grid latest" id="latest-feed">
+          <article class="card">
+            <a class="card-media" href="#">
+              <img src="images/politique.jpg" alt="Politique">
+            </a>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="badge">Politique</span>
+                <time datetime="2025-08-26">26 août 2025</time>
+              </div>
+              <h3 class="card-title"><a href="#">Réforme électorale: les points clés</a></h3>
+              <p class="card-excerpt">Mesures proposées et impacts potentiels.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <a class="card-media" href="#">
+              <img src="images/international.jpg" alt="International">
+            </a>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="badge">International</span>
+                <time datetime="2025-08-26">26 août 2025</time>
+              </div>
+              <h3 class="card-title"><a href="#">Sommet européen: les enjeux</a></h3>
+              <p class="card-excerpt">Sécurité, économie, climat: l’essentiel.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <a class="card-media" href="#">
+              <img src="images/technologie.jpg" alt="Technologie">
+            </a>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="badge">Technologie</span>
+                <time datetime="2025-08-26">26 août 2025</time>
+              </div>
+              <h3 class="card-title"><a href="#">IA générative: nouveaux usages</a></h3>
+              <p class="card-excerpt">Tour d’horizon des applications du quotidien.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <a class="card-media" href="#">
+              <img src="images/culture.jpg" alt="Culture">
+            </a>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="badge">Culture</span>
+                <time datetime="2025-08-26">26 août 2025</time>
+              </div>
+              <h3 class="card-title"><a href="#">Rentrée littéraire: 5 livres à suivre</a></h3>
+              <p class="card-excerpt">Sélection d’ouvrages et premières critiques.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="categories" class="section">
+      <div class="container section-header">
+        <h2>Catégories</h2>
+        <p class="muted">Parcourez les articles par thème.</p>
+      </div>
+
+      <div id="politique" class="container category">
+        <h3>Politique</h3>
+        <div class="grid">
+          <article class="card">
+            <a class="card-media" href="#"><img src="images/politique-2.jpg" alt="Débat politique"></a>
+            <div class="card-body">
+              <div class="card-meta"><span class="badge">Politique</span><time datetime="2025-08-25">25 août 2025</time></div>
+              <h4 class="card-title"><a href="#">Débat à l’assemblée</a></h4>
+              <p class="card-excerpt">Synthèse des positions et calendrier.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div id="international" class="container category">
+        <h3>International</h3>
+        <div class="grid">
+          <article class="card">
+            <a class="card-media" href="#"><img src="images/international-2.jpg" alt="Monde"></a>
+            <div class="card-body">
+              <div class="card-meta"><span class="badge">International</span><time datetime="2025-08-24">24 août 2025</time></div>
+              <h4 class="card-title"><a href="#">Accords en vue</a></h4>
+              <p class="card-excerpt">Points d’accord et de blocage.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div id="technologie" class="container category">
+        <h3>Technologie</h3>
+        <div class="grid">
+          <article class="card">
+            <a class="card-media" href="#"><img src="images/technologie-2.jpg" alt="Tech"></a>
+            <div class="card-body">
+              <div class="card-meta"><span class="badge">Technologie</span><time datetime="2025-08-23">23 août 2025</time></div>
+              <h4 class="card-title"><a href="#">Cyber-sécurité</a></h4>
+              <p class="card-excerpt">Bonnes pratiques essentielles.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div id="culture" class="container category">
+        <h3>Culture</h3>
+        <div class="grid">
+          <article class="card">
+            <a class="card-media" href="#"><img src="images/culture-2.jpg" alt="Culture"></a>
+            <div class="card-body">
+              <div class="card-meta"><span class="badge">Culture</span><time datetime="2025-08-22">22 août 2025</time></div>
+              <h4 class="card-title"><a href="#">Festival d’automne</a></h4>
+              <p class="card-excerpt">Sélection de spectacles.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Blog personnel - Actualité mise à jour chaque jour</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
